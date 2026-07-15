@@ -236,7 +236,11 @@ for name in atomic atomic_asneeded gomp itm quadmath {a,hwa,l,t,ub}san; do
   # depending on the order of iteration (and thus file moves), symlinks from one lib to another
   # (e.g. libatomic_asneeded.a -> libatomic.a) might not be valid; allow broken symlinks with -L
   if [[ -e "${PREFIX}/lib/lib${name}.a" || -L "${PREFIX}/lib/lib${name}.a" ]]; then
-   mv ${PREFIX}/lib/lib${name}.*a ${PREFIX}/lib/gcc/${TARGET}/${gcc_version}/
+   cp -a ${PREFIX}/lib/lib${name}.*a ${PREFIX}/lib/gcc/${TARGET}/${gcc_version}/
+   # keep the mingw import libraries (*.dll.a) in place: they belong to the
+   # libgcc/libgomp runtime outputs, which select their files from the same
+   # staging prefix as this output
+   find ${PREFIX}/lib -maxdepth 1 -name "lib${name}.*a" ! -name "*.dll.a" -delete
   fi
   if [[ -e "${PREFIX}/${TARGET}/lib/lib${name}.a" || -L "${PREFIX}/${TARGET}/lib/lib${name}.a" ]]; then
    mv ${PREFIX}/${TARGET}/lib/lib${name}.*a ${PREFIX}/lib/gcc/${TARGET}/${gcc_version}/
