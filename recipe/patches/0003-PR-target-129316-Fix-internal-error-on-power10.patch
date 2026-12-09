@@ -1,0 +1,76 @@
+From 8ffdf53806073fcf9979ac829156eb220a5208e9 Mon Sep 17 00:00:00 2001
+From: Michael Meissner <meissner@linux.ibm.com>
+Date: Tue, 8 Dec 2026 11:55:22 -0500
+Subject: [PATCH 3/5] PR target/129316 - Fix internal error on power10
+
+The PowerPC GCC compiler assumed that with PC-relative addressing, all potential
+sibcalls are valid because we don't need a TOC pointer for direct calls.  But
+when -fno-plt is used, we don't have a direct call.  This patch reworks the
+assertion.
+
+2026-12-08  Michael Meissner  <meissner@linux.ibm.com>
+
+gcc/
+
+	PR target/129316
+	* config/rs6000/rs6000.cc (rs6000_sibcall_aix): Do not issue an
+	internal error on power10 for an indirect sibling call.
+
+gcc/testsuite/
+
+	PR target/129316
+	* gcc.target/powerpc/pr129316.c: New test.
+---
+ gcc/config/rs6000/rs6000.cc                 | 15 +++++----------
+ gcc/testsuite/gcc.target/powerpc/pr129316.c | 16 ++++++++++++++++
+ 2 files changed, 21 insertions(+), 10 deletions(-)
+ create mode 100644 gcc/testsuite/gcc.target/powerpc/pr129316.c
+
+diff --git a/gcc/config/rs6000/rs6000.cc b/gcc/config/rs6000/rs6000.cc
+index e60a99b6485..093d04dc86f 100644
+--- a/gcc/config/rs6000/rs6000.cc
++++ b/gcc/config/rs6000/rs6000.cc
+@@ -26309,16 +26309,11 @@ rs6000_sibcall_aix (rtx value, rtx func_desc, rtx tlsarg, rtx cookie)
+   if (global_tlsarg)
+     tlsarg = global_tlsarg;
+ 
+-  /* Handle longcall attributes.  */
+-  if (INTVAL (cookie) & CALL_LONG && SYMBOL_REF_P (func_desc))
+-    {
+-      /* PCREL can do a sibling call to a longcall function
+-	 because we don't need to restore the TOC register.  */
+-      gcc_assert (rs6000_pcrel_p ());
+-      func_desc = rs6000_longcall_ref (func_desc, tlsarg);
+-    }
+-  else
+-    gcc_assert (INTVAL (cookie) == 0);
++  /* PCREL can do a sibling call to a longcall function
++     because we don't need to restore the TOC register.  */
++  if (INTVAL (cookie) & CALL_LONG && SYMBOL_REF_P (func_desc)
++      && rs6000_pcrel_p ())
++    func_desc = rs6000_longcall_ref (func_desc, tlsarg);
+ 
+   /* For ELFv2, r12 and CTR need to hold the function address
+      for an indirect call.  */
+diff --git a/gcc/testsuite/gcc.target/powerpc/pr129316.c b/gcc/testsuite/gcc.target/powerpc/pr129316.c
+new file mode 100644
+index 00000000000..ad31c33f70a
+--- /dev/null
++++ b/gcc/testsuite/gcc.target/powerpc/pr129316.c
+@@ -0,0 +1,16 @@
++/* { dg-do compile } */
++/* { dg-require-effective-target power10_ok } */
++/* { dg-options "-mdejagnu-cpu=power10 -O2 -fPIC -fno-plt" } */
++
++/* This failed on power10 if -fno-plt is used.  */
++
++void (*foo) (void);
++extern void bar (void);
++
++void
++baz (void)
++{
++  bar ();
++  if (foo)
++    foo ();
++}

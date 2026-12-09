@@ -1,5 +1,5 @@
 {% set version = gcc_version %}
-{% set build_num = 7 %}
+{% set build_num = 8 %}
 
 {% if gcc_maj_ver is not defined %}
 {% set gcc_maj_ver = 15 %}
@@ -32,9 +32,12 @@ source:
     patches:
       - patches/0001-allow-commands-in-main-specfile.patch
       - patches/0002-patch-zoneinfo_dir_override-to-point-to-our-tzdata.patch
+      # backport https://github.com/gcc-mirror/gcc/commit/9f81fef58eef64f430656b10df4fb29d89100089
+      # because numpy ICE's without it, c.f. https://github.com/numpy/numpy/issues/33619
+      - patches/0003-PR-target-129316-Fix-internal-error-on-power10.patch
       {% if cross_target_platform.startswith("linux-") %}
-      - patches/0003-add-ldl-to-libstdc___la_LDFLAGS.patch
-      - patches/0004-Hardcode-HAVE_ALIGNED_ALLOC-1-in-libstdc-v3-configur.patch
+      - patches/0004-add-ldl-to-libstdc___la_LDFLAGS.patch
+      - patches/0005-Hardcode-HAVE_ALIGNED_ALLOC-1-in-libstdc-v3-configur.patch
       {% elif cross_target_platform.startswith("win-") %}
       # for GCC 16: https://github.com/msys2/MINGW-packages/tree/fc4afbaccc4fc855b2c96a881cc1a5bc81ab41d2/mingw-w64-gcc
       #             + patch 0022b

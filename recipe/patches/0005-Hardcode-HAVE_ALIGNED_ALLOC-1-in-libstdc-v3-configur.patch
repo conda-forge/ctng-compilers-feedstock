@@ -1,17 +1,17 @@
-From f260d6c635590fa1ba57b36548d774645c463a30 Mon Sep 17 00:00:00 2001
+From e1b795110ac10fadabcc9b4c04de511ba60969ea Mon Sep 17 00:00:00 2001
 From: Nehal J Wani <nehaljw.kkd1@gmail.com>
 Date: Tue, 12 Jun 2018 05:26:24 +0000
-Subject: [PATCH 4/4] Hardcode HAVE_ALIGNED_ALLOC=1 in libstdc++-v3/configure
+Subject: [PATCH 5/5] Hardcode HAVE_ALIGNED_ALLOC=1 in libstdc++-v3/configure
 
 ---
  libstdc++-v3/configure | 16 ++++++++++++++++
  1 file changed, 16 insertions(+)
 
 diff --git a/libstdc++-v3/configure b/libstdc++-v3/configure
-index 6713e4504b1..d0a89e85ed2 100755
+index bc9dce5e288..4d12c343e8e 100755
 --- a/libstdc++-v3/configure
 +++ b/libstdc++-v3/configure
-@@ -26580,6 +26580,11 @@ _ACEOF
+@@ -26591,6 +26591,11 @@ _ACEOF
  fi
  done
  
@@ -23,7 +23,7 @@ index 6713e4504b1..d0a89e85ed2 100755
  
    # For iconv support.
  
-@@ -38771,6 +38776,9 @@ _ACEOF
+@@ -38782,6 +38787,9 @@ _ACEOF
  fi
  done
  
@@ -33,7 +33,7 @@ index 6713e4504b1..d0a89e85ed2 100755
      ;;
  
    *-fuchsia*)
-@@ -42692,6 +42700,10 @@ fi
+@@ -42703,6 +42711,10 @@ fi
  done
  
  
@@ -44,7 +44,7 @@ index 6713e4504b1..d0a89e85ed2 100755
      ;;
    *-mingw32*)
  
-@@ -46304,6 +46316,10 @@ _ACEOF
+@@ -46315,6 +46327,10 @@ _ACEOF
  fi
  done
  
