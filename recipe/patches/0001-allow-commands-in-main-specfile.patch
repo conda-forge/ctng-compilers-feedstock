@@ -1,7 +1,7 @@
-From 6a70f75733b5b411aa74ef8622484ec181aab88a Mon Sep 17 00:00:00 2001
+From 40cec997dc24c20f68d538f40c2c7a141d3cb969 Mon Sep 17 00:00:00 2001
 From: Tim Snyder <snyder.tim@gmail.com>
 Date: Tue, 29 Mar 2022 22:33:27 +0000
-Subject: [PATCH 1/4] allow % commands in main specfile
+Subject: [PATCH 1/5] allow % commands in main specfile
 
 ---
  gcc/gcc.cc | 3 ++-

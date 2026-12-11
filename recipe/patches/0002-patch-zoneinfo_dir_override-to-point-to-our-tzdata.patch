@@ -1,17 +1,17 @@
-From fa998756ea8513d4639dcf9d9d33584e2408033d Mon Sep 17 00:00:00 2001
+From 2c196747f6f68abacd6827183c35c82b74334597 Mon Sep 17 00:00:00 2001
 From: "H. Vetinari" <h.vetinari@gmx.com>
 Date: Fri, 21 Jun 2024 12:41:07 +1100
-Subject: [PATCH 2/4] patch zoneinfo_dir_override to point to our tzdata
+Subject: [PATCH 2/5] patch zoneinfo_dir_override to point to our tzdata
 
 ---
  libstdc++-v3/src/c++20/tzdb.cc | 79 +++++++++++++++++++++++++++++-----
  1 file changed, 68 insertions(+), 11 deletions(-)
 
 diff --git a/libstdc++-v3/src/c++20/tzdb.cc b/libstdc++-v3/src/c++20/tzdb.cc
-index b0fbfc46a6d..cc4ba02e093 100644
+index 42b39a47ea9..70c1a2b0020 100644
 --- a/libstdc++-v3/src/c++20/tzdb.cc
 +++ b/libstdc++-v3/src/c++20/tzdb.cc
-@@ -65,6 +65,15 @@
+@@ -66,6 +66,15 @@
  # define USE_ATOMIC_SHARED_PTR 0
  #endif
  
@@ -25,9 +25,9 @@ index b0fbfc46a6d..cc4ba02e093 100644
 +#endif
 +
  #if USE_ATOMIC_SHARED_PTR && ! USE_ATOMIC_LIST_HEAD
+ // Cannot use atomic<shared_ptr<T>> without lock-free atomic<T*>.
  # error Unsupported combination
- #endif
-@@ -79,25 +88,73 @@
+@@ -81,25 +90,73 @@
  
  namespace __gnu_cxx
  {
