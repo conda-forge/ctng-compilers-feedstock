@@ -239,6 +239,10 @@ outputs:
         - ${CC} -Wall c_aligned.o -o c_aligned -Wl,-rpath,/foo && {{ TARGET }}-readelf -d c_aligned | grep RPATH | grep "/foo:${PREFIX}/lib"  # [cross_target_platform == target_platform and linux]
         - ${CC} -Wall tests/hello_world.c -c -o hello_world.o -v
         - ${CC} -Wall hello_world.o -o hello_world -v
+        # The stack restore uses t1, so it must not hold the address of the tail call
+        - ${CC} -O2 -fPIC -fno-plt -march=rv64gcv tests/rvv_tail_call.c -S -o rvv_tail_call.s      # [cross_target_platform == "linux-riscv64"]
+        - grep vlenb rvv_tail_call.s                                                               # [cross_target_platform == "linux-riscv64"]
+        - if grep -E "jr[[:space:]]+t1" rvv_tail_call.s; then exit 1; fi                           # [cross_target_platform == "linux-riscv64"]
         {% if cross_target_platform.startswith("linux-") %}
         - test -f ${PREFIX}/lib/gcc/{{ TARGET }}/{{ gcc_version }}/libgcc_s.so
         - test -f ${PREFIX}/lib/gcc/{{ TARGET }}/{{ gcc_version }}/libsanitizer.spec
