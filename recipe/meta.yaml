@@ -1,5 +1,5 @@
 {% set version = gcc_version %}
-{% set build_num = 8 %}
+{% set build_num = 9 %}
 
 {% if gcc_maj_ver is not defined %}
 {% set gcc_maj_ver = 15 %}
@@ -38,6 +38,9 @@ source:
       {% if cross_target_platform.startswith("linux-") %}
       - patches/0004-add-ldl-to-libstdc___la_LDFLAGS.patch
       - patches/0005-Hardcode-HAVE_ALIGNED_ALLOC-1-in-libstdc-v3-configur.patch
+      # backport https://github.com/gcc-mirror/gcc/commit/8ce6824e3b096f6bc0ce4c9352a090e3ee380a5e
+      # functions with an RVV stack frame jump to a wrong address in tail calls; fixed in 16.2 and after 15.3
+      - patches/0006-RISC-V-Exclude-t1-from-SIBCALL_REGS.patch                  # [gcc_maj_ver == 15]
       {% elif cross_target_platform.startswith("win-") %}
       # for GCC 16: https://github.com/msys2/MINGW-packages/tree/fc4afbaccc4fc855b2c96a881cc1a5bc81ab41d2/mingw-w64-gcc
       #             + patch 0022b
