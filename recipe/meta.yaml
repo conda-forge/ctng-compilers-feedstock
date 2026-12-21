@@ -1,5 +1,5 @@
 {% set version = gcc_version %}
-{% set build_num = 9 %}
+{% set build_num = 10 %}
 
 {% if gcc_maj_ver is not defined %}
 {% set gcc_maj_ver = 15 %}
@@ -247,6 +247,14 @@ outputs:
         - test -f ${PREFIX}/lib/gcc/{{ TARGET }}/{{ gcc_version }}/libgcc_s.so
         - test -f ${PREFIX}/lib/gcc/{{ TARGET }}/{{ gcc_version }}/libsanitizer.spec
         - test -f ${PREFIX}/lib/gcc/{{ TARGET }}/{{ gcc_version }}/libasan_preinit.o
+        - test -L ${PREFIX}/lib/bfd-plugins/{{ TARGET }}-liblto_plugin.so                                                                             # [unix]
+        - test -f ${PREFIX}/lib/bfd-plugins/{{ TARGET }}-liblto_plugin.so                                                                             # [unix]
+        - test "$(readlink ${PREFIX}/lib/bfd-plugins/{{ TARGET }}-liblto_plugin.so)" = "../../libexec/gcc/{{ TARGET }}/{{ gcc_version }}/liblto_plugin.so"  # [unix]
+        - ${CC} -flto -fno-fat-lto-objects -Itests -c tests/libhowdy.c -o libhowdy_lto.o                                                              # [unix]
+        - {{ TARGET }}-ar rcs libhowdy_lto.a libhowdy_lto.o                                                                                           # [unix]
+        - {{ TARGET }}-nm -s libhowdy_lto.a | grep -w howdy                                                                                           # [unix]
+        - ${CC} -flto -Itests tests/howdy-dso.c libhowdy_lto.a -o howdy_lto                                                                           # [unix]
+        - ./howdy_lto                                                                                                                                 # [linux and cross_target_platform == target_platform]
         {% elif cross_target_platform.startswith("osx-") %}
         - test -f ${PREFIX}/lib/gcc/{{ TARGET }}/{{ gcc_version }}/libgcc_s.1.1.dylib
         - find ${PREFIX}/{{ TARGET }} || true
@@ -255,6 +263,8 @@ outputs:
         - test -f ${PREFIX}/lib/gcc/{{ TARGET }}/{{ gcc_version }}/libgcc_s.a
         - test -f ${PREFIX}/lib/gcc/{{ TARGET }}/{{ gcc_version }}/libquadmath.a
         - test -f ${PREFIX}/lib/gcc/{{ TARGET }}/{{ gcc_version }}/libgomp.a
+        - test -L ${PREFIX}/lib/bfd-plugins/{{ TARGET }}-liblto_plugin.so                                                                             # [unix]
+        - test -f ${PREFIX}/lib/bfd-plugins/{{ TARGET }}-liblto_plugin.so                                                                             # [unix]
         - test ! -f ${PREFIX}/lib/gcc/{{ TARGET }}/{{ gcc_version }}/libatomic_asneeded.a   # [win]
         {% endif %}
         - test -f ${PREFIX}/lib/gcc/{{ TARGET }}/{{ gcc_version }}/libgomp.spec

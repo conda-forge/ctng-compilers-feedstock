@@ -17,10 +17,10 @@ pushd ${SRC_DIR}/build
   make -C gcc prefix=${PREFIX} install-driver install-cpp install-gcc-ar install-headers install-plugin install-lto-wrapper install-collect2
   # not sure if this is the same as the line above.  Run both, just in case
   make -C lto-plugin prefix=${PREFIX} install || true
-  install -dm755 ${PREFIX}/lib/bfd-plugins/ || true
-
-  # statically linked, so this so does not exist
-  # ln -s $PREFIX/lib/gcc/$TARGET/liblto_plugin.so ${PREFIX}/lib/bfd-plugins/
+  if [[ -f "${PREFIX}/${_libdir}/liblto_plugin.so" ]]; then
+    install -dm755 ${PREFIX}/lib/bfd-plugins/
+    ln -sf "../../${_libdir}/liblto_plugin.so" "${PREFIX}/lib/bfd-plugins/${TARGET}-liblto_plugin.so"
+  fi
 
   make -C libcpp prefix=${PREFIX} install
 
