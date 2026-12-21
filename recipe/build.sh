@@ -147,6 +147,12 @@ if [[ "$TARGET" == *riscv64* ]]; then
   GCC_CONFIGURE_OPTIONS+=(--with-abi=lp64d)
 fi
 
+if [[ "${HOST}" == *darwin* ]]; then
+  # The compilers are not activated, so the usual conda LDFLAGS are missing.
+  # Leave room in the headers for conda-build to change the rpaths.
+  export LDFLAGS="${LDFLAGS:-} -Wl,-headerpad_max_install_names"
+fi
+
 ../configure \
   --prefix="$PREFIX" \
   --with-slibdir="$PREFIX/lib" \
