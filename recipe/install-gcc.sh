@@ -18,8 +18,8 @@ pushd ${SRC_DIR}/build
   # not sure if this is the same as the line above.  Run both, just in case
   make -C lto-plugin prefix=${PREFIX} install || true
   if [[ -f "${PREFIX}/${_libdir}/liblto_plugin.so" ]]; then
-    install -dm755 ${PREFIX}/lib/bfd-plugins/
-    ln -sf "../../${_libdir}/liblto_plugin.so" "${PREFIX}/lib/bfd-plugins/${TARGET}-liblto_plugin.so"
+    mkdir -p ${PREFIX}/lib/bfd-plugins
+    ln -sf "${PREFIX}/${_libdir}/liblto_plugin.so" "${PREFIX}/lib/bfd-plugins/${TARGET}-liblto_plugin.so"
   fi
 
   make -C libcpp prefix=${PREFIX} install
