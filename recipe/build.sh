@@ -357,12 +357,17 @@ if [[ "${HOST}" == "${TARGET}" ]]; then
     rm -rf ${PREFIX}/lib/libgomp.*dylib
     rm -rf ${PREFIX}/lib/libgomp.a
   fi
+  # linker script (only for GCC 16+) that every link by gcc uses; only the
+  # compiler needs it, so don't leave it in ${PREFIX}/lib with libgcc's libraries
+  if [[ -f "${PREFIX}/lib/libatomic_asneeded.so" ]]; then
+    mv ${PREFIX}/lib/libatomic_asneeded.so ${PREFIX}/lib/gcc/${TARGET}/${gcc_version}/
+  fi
   # making these this way so conda build doesn't muck with them
   pushd ${PREFIX}/lib/gcc/${TARGET}/${gcc_version}/
     if [[ "${TARGET}" == *darwin* ]]; then
       ln -sf ../../../libomp.dylib libgomp.dylib
     fi
-    for name in atomic atomic_asneeded gomp cc1 itm quadmath {a,hwa,l,t,ub}san; do
+    for name in atomic gomp cc1 itm quadmath {a,hwa,l,t,ub}san; do
       [ -e "${PREFIX}/lib/lib${name}${SHLIB_EXT}" ] || continue
       ln -s ../../../lib${name}${SHLIB_EXT} lib${name}${SHLIB_EXT}
     done

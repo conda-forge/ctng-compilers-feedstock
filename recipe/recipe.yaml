@@ -378,6 +378,8 @@ outputs:
                 then:
                   - "${{ path_prefix }}lib/gcc/${{ TARGET }}/${{ gcc_version }}/libsanitizer.spec"
                   - "${{ path_prefix }}lib/gcc/${{ TARGET }}/${{ gcc_version }}/libasan_preinit.o"
+              - if: cross_target_linux and gcc_maj_ver == "16"
+                then: "${{ path_prefix }}lib/gcc/${{ TARGET }}/${{ gcc_version }}/libatomic_asneeded.so"
             not_exists:
               - if: not cross_target_osx
                 then:
