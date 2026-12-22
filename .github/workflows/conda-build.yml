@@ -22,8 +22,8 @@ jobs:
       max-parallel: 50
       matrix:
         include:
-          - CONFIG: linux_64_cross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver14gcc_version14.4.0
-            CONFIG_SHORT: linux_64_cross_target_platformlinux-64cr_h19a248bc
+          - CONFIG: linux_64_TARGETaarch64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2._h674055c2
+            CONFIG_SHORT: linux_64_TARGETaarch64-conda-linux-gnucr_h674055c2
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -35,8 +35,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_cross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: linux_64_cross_target_platformlinux-64cr_h40169269
+          - CONFIG: linux_64_TARGETaarch64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2._h8903bf7d
+            CONFIG_SHORT: linux_64_TARGETaarch64-conda-linux-gnucr_h8903bf7d
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -48,8 +48,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_cross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: linux_64_cross_target_platformlinux-64cr_h0f6d90cc
+          - CONFIG: linux_64_TARGETaarch64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2._hc83f86d0
+            CONFIG_SHORT: linux_64_TARGETaarch64-conda-linux-gnucr_hc83f86d0
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -61,8 +61,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_cross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver14gcc_version14.4.0
-            CONFIG_SHORT: linux_64_cross_target_platformlinux-aarc_h2716ad35
+          - CONFIG: linux_64_TARGETarm64-apple-darwin20.0.0cross_target_cxx_stdliblibcxxcross_target_platformosx-arm64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ve_h4f29fafc
+            CONFIG_SHORT: linux_64_TARGETarm64-apple-darwin20.0.0c_h4f29fafc
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -74,8 +74,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_cross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: linux_64_cross_target_platformlinux-aarc_hf3433889
+          - CONFIG: linux_64_TARGETarm64-apple-darwin20.0.0cross_target_cxx_stdliblibcxxcross_target_platformosx-arm64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ve_h7e972c77
+            CONFIG_SHORT: linux_64_TARGETarm64-apple-darwin20.0.0c_h7e972c77
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -87,8 +87,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_cross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: linux_64_cross_target_platformlinux-aarc_h22b52457
+          - CONFIG: linux_64_TARGETpowerpc64le-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_versi_h403a919c
+            CONFIG_SHORT: linux_64_TARGETpowerpc64le-conda-linux-g_h403a919c
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -100,8 +100,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_cross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver14gcc_version14.4.0
-            CONFIG_SHORT: linux_64_cross_target_platformlinux-ppc6_h6d63293a
+          - CONFIG: linux_64_TARGETpowerpc64le-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_versi_h48c14051
+            CONFIG_SHORT: linux_64_TARGETpowerpc64le-conda-linux-g_h48c14051
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -113,8 +113,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_cross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: linux_64_cross_target_platformlinux-ppc6_h53af44a1
+          - CONFIG: linux_64_TARGETpowerpc64le-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_versi_h8c949828
+            CONFIG_SHORT: linux_64_TARGETpowerpc64le-conda-linux-g_h8c949828
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -126,8 +126,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_cross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: linux_64_cross_target_platformlinux-ppc6_ha1c730c2
+          - CONFIG: linux_64_TARGETriscv64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_version2._h8455821b
+            CONFIG_SHORT: linux_64_TARGETriscv64-conda-linux-gnucr_h8455821b
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -139,8 +139,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_cross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_version2.39gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: linux_64_cross_target_platformlinux-risc_h919330cd
+          - CONFIG: linux_64_TARGETriscv64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_version2._hd45bceb8
+            CONFIG_SHORT: linux_64_TARGETriscv64-conda-linux-gnucr_hd45bceb8
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -152,8 +152,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_cross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_version2.39gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: linux_64_cross_target_platformlinux-risc_he04bb0f5
+          - CONFIG: linux_64_TARGETx86_64-apple-darwin13.4.0cross_target_cxx_stdliblibcxxcross_target_platformosx-64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver1_h75b5bb9c
+            CONFIG_SHORT: linux_64_TARGETx86_64-apple-darwin13.4.0_h75b5bb9c
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -165,8 +165,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_cross_target_platformosx-64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: linux_64_cross_target_platformosx-64cros_h37a85d45
+          - CONFIG: linux_64_TARGETx86_64-apple-darwin13.4.0cross_target_cxx_stdliblibcxxcross_target_platformosx-64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver1_h8aee10b4
+            CONFIG_SHORT: linux_64_TARGETx86_64-apple-darwin13.4.0_h8aee10b4
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -178,8 +178,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_cross_target_platformosx-64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: linux_64_cross_target_platformosx-64cros_hd2a9183b
+          - CONFIG: linux_64_TARGETx86_64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc__h049d9909
+            CONFIG_SHORT: linux_64_TARGETx86_64-conda-linux-gnucro_h049d9909
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -191,8 +191,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_cross_target_platformosx-arm64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: linux_64_cross_target_platformosx-arm64c_h9d8ae609
+          - CONFIG: linux_64_TARGETx86_64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc__h2a0f27b3
+            CONFIG_SHORT: linux_64_TARGETx86_64-conda-linux-gnucro_h2a0f27b3
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -204,8 +204,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_cross_target_platformosx-arm64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: linux_64_cross_target_platformosx-arm64c_hb22ca194
+          - CONFIG: linux_64_TARGETx86_64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc__hc6cf0b96
+            CONFIG_SHORT: linux_64_TARGETx86_64-conda-linux-gnucro_hc6cf0b96
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -217,8 +217,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_cross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj_ver14gcc_version14.4.0
-            CONFIG_SHORT: linux_64_cross_target_platformwin-64cros_h28ddd367
+          - CONFIG: linux_64_TARGETx86_64-w64-mingw32cross_target_cxx_stdliblibstdcxxcross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_ma_h3beba0ff
+            CONFIG_SHORT: linux_64_TARGETx86_64-w64-mingw32cross_t_h3beba0ff
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -230,8 +230,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_cross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: linux_64_cross_target_platformwin-64cros_h9bb164bf
+          - CONFIG: linux_64_TARGETx86_64-w64-mingw32cross_target_cxx_stdliblibstdcxxcross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_ma_ha56f2252
+            CONFIG_SHORT: linux_64_TARGETx86_64-w64-mingw32cross_t_ha56f2252
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -243,8 +243,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_cross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: linux_64_cross_target_platformwin-64cros_hbe62f8ef
+          - CONFIG: linux_64_TARGETx86_64-w64-mingw32cross_target_cxx_stdliblibstdcxxcross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_ma_hacd4b8b6
+            CONFIG_SHORT: linux_64_TARGETx86_64-w64-mingw32cross_t_hacd4b8b6
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -256,8 +256,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_cross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver14gcc_version14.4.0
-            CONFIG_SHORT: linux_aarch64_cross_target_platformlinux_h7a18d0c6
+          - CONFIG: linux_aarch64_TARGETaarch64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_vers_h2a7fb494
+            CONFIG_SHORT: linux_aarch64_TARGETaarch64-conda-linux-_h2a7fb494
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -269,8 +269,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_cross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: linux_aarch64_cross_target_platformlinux_hf35a4090
+          - CONFIG: linux_aarch64_TARGETaarch64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_vers_h56768d30
+            CONFIG_SHORT: linux_aarch64_TARGETaarch64-conda-linux-_h56768d30
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -282,8 +282,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_cross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: linux_aarch64_cross_target_platformlinux_hcc96d22d
+          - CONFIG: linux_aarch64_TARGETaarch64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_vers_he2def82c
+            CONFIG_SHORT: linux_aarch64_TARGETaarch64-conda-linux-_he2def82c
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -295,8 +295,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_cross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver14gcc_version14.4.0
-            CONFIG_SHORT: linux_aarch64_cross_target_platformlinux_hf1e396b2
+          - CONFIG: linux_aarch64_TARGETarm64-apple-darwin20.0.0cross_target_cxx_stdliblibcxxcross_target_platformosx-arm64cross_target_stdlibNonecross_target_stdlib_version0gcc_m_h2a94bbd9
+            CONFIG_SHORT: linux_aarch64_TARGETarm64-apple-darwin20_h2a94bbd9
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -308,8 +308,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_cross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: linux_aarch64_cross_target_platformlinux_h6a6b3ebf
+          - CONFIG: linux_aarch64_TARGETarm64-apple-darwin20.0.0cross_target_cxx_stdliblibcxxcross_target_platformosx-arm64cross_target_stdlibNonecross_target_stdlib_version0gcc_m_hf9c4e95e
+            CONFIG_SHORT: linux_aarch64_TARGETarm64-apple-darwin20_hf9c4e95e
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -321,8 +321,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_cross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: linux_aarch64_cross_target_platformlinux_h69e7945b
+          - CONFIG: linux_aarch64_TARGETpowerpc64le-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib__h56f93bc2
+            CONFIG_SHORT: linux_aarch64_TARGETpowerpc64le-conda-li_h56f93bc2
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -334,8 +334,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_cross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver14gcc_version14.4.0
-            CONFIG_SHORT: linux_aarch64_cross_target_platformlinux_h8b2caa13
+          - CONFIG: linux_aarch64_TARGETpowerpc64le-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib__h6538026f
+            CONFIG_SHORT: linux_aarch64_TARGETpowerpc64le-conda-li_h6538026f
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -347,8 +347,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_cross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: linux_aarch64_cross_target_platformlinux_hc32cadf0
+          - CONFIG: linux_aarch64_TARGETpowerpc64le-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib__hd77eaa2c
+            CONFIG_SHORT: linux_aarch64_TARGETpowerpc64le-conda-li_hd77eaa2c
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -360,8 +360,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_cross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: linux_aarch64_cross_target_platformlinux_h6272efd5
+          - CONFIG: linux_aarch64_TARGETriscv64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_vers_h9bf3fec5
+            CONFIG_SHORT: linux_aarch64_TARGETriscv64-conda-linux-_h9bf3fec5
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -373,8 +373,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_cross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_version2.39gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: linux_aarch64_cross_target_platformlinux_h7e7961d5
+          - CONFIG: linux_aarch64_TARGETriscv64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_vers_hf19de916
+            CONFIG_SHORT: linux_aarch64_TARGETriscv64-conda-linux-_hf19de916
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -386,8 +386,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_cross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_version2.39gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: linux_aarch64_cross_target_platformlinux_h7e9882b0
+          - CONFIG: linux_aarch64_TARGETx86_64-apple-darwin13.4.0cross_target_cxx_stdliblibcxxcross_target_platformosx-64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_h368ae936
+            CONFIG_SHORT: linux_aarch64_TARGETx86_64-apple-darwin1_h368ae936
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -399,8 +399,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_cross_target_platformosx-64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: linux_aarch64_cross_target_platformosx-6_h9d0c04b3
+          - CONFIG: linux_aarch64_TARGETx86_64-apple-darwin13.4.0cross_target_cxx_stdliblibcxxcross_target_platformosx-64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_hed58a8f0
+            CONFIG_SHORT: linux_aarch64_TARGETx86_64-apple-darwin1_hed58a8f0
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -412,8 +412,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_cross_target_platformosx-64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: linux_aarch64_cross_target_platformosx-6_hba2e3af7
+          - CONFIG: linux_aarch64_TARGETx86_64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.1_h73cce7a0
+            CONFIG_SHORT: linux_aarch64_TARGETx86_64-conda-linux-g_h73cce7a0
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -425,8 +425,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_cross_target_platformosx-arm64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: linux_aarch64_cross_target_platformosx-a_h13b86ff5
+          - CONFIG: linux_aarch64_TARGETx86_64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.1_hb2af5a3d
+            CONFIG_SHORT: linux_aarch64_TARGETx86_64-conda-linux-g_hb2af5a3d
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -438,8 +438,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_cross_target_platformosx-arm64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: linux_aarch64_cross_target_platformosx-a_h4a762176
+          - CONFIG: linux_aarch64_TARGETx86_64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.1_hd90f7652
+            CONFIG_SHORT: linux_aarch64_TARGETx86_64-conda-linux-g_hd90f7652
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -451,8 +451,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_cross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj_ver14gcc_version14.4.0
-            CONFIG_SHORT: linux_aarch64_cross_target_platformwin-6_h6a810cf2
+          - CONFIG: linux_aarch64_TARGETx86_64-w64-mingw32cross_target_cxx_stdliblibstdcxxcross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12g_h1e9baad5
+            CONFIG_SHORT: linux_aarch64_TARGETx86_64-w64-mingw32cr_h1e9baad5
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -464,8 +464,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_cross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: linux_aarch64_cross_target_platformwin-6_hff7abcbb
+          - CONFIG: linux_aarch64_TARGETx86_64-w64-mingw32cross_target_cxx_stdliblibstdcxxcross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12g_h84efdbee
+            CONFIG_SHORT: linux_aarch64_TARGETx86_64-w64-mingw32cr_h84efdbee
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -477,8 +477,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_cross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: linux_aarch64_cross_target_platformwin-6_hb5a83ab8
+          - CONFIG: linux_aarch64_TARGETx86_64-w64-mingw32cross_target_cxx_stdliblibstdcxxcross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12g_hd125ef6f
+            CONFIG_SHORT: linux_aarch64_TARGETx86_64-w64-mingw32cr_hd125ef6f
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -490,8 +490,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_ppc64le_cross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver14gcc_version14.4.0
-            CONFIG_SHORT: linux_ppc64le_cross_target_platformlinux_h29d0abce
+          - CONFIG: linux_ppc64le_TARGETaarch64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_vers_h48164e3d
+            CONFIG_SHORT: linux_ppc64le_TARGETaarch64-conda-linux-_h48164e3d
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -503,8 +503,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_ppc64le_cross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: linux_ppc64le_cross_target_platformlinux_h893aa3c7
+          - CONFIG: linux_ppc64le_TARGETaarch64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_vers_h9fd8ddc1
+            CONFIG_SHORT: linux_ppc64le_TARGETaarch64-conda-linux-_h9fd8ddc1
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -516,8 +516,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_ppc64le_cross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: linux_ppc64le_cross_target_platformlinux_h54be5f20
+          - CONFIG: linux_ppc64le_TARGETaarch64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_vers_hdbc6f01c
+            CONFIG_SHORT: linux_ppc64le_TARGETaarch64-conda-linux-_hdbc6f01c
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -529,8 +529,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_ppc64le_cross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver14gcc_version14.4.0
-            CONFIG_SHORT: linux_ppc64le_cross_target_platformlinux_he18a566f
+          - CONFIG: linux_ppc64le_TARGETarm64-apple-darwin20.0.0cross_target_cxx_stdliblibcxxcross_target_platformosx-arm64cross_target_stdlibNonecross_target_stdlib_version0gcc_m_h0bc1a7c3
+            CONFIG_SHORT: linux_ppc64le_TARGETarm64-apple-darwin20_h0bc1a7c3
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -542,8 +542,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_ppc64le_cross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: linux_ppc64le_cross_target_platformlinux_h15985242
+          - CONFIG: linux_ppc64le_TARGETarm64-apple-darwin20.0.0cross_target_cxx_stdliblibcxxcross_target_platformosx-arm64cross_target_stdlibNonecross_target_stdlib_version0gcc_m_hf269874d
+            CONFIG_SHORT: linux_ppc64le_TARGETarm64-apple-darwin20_hf269874d
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -555,8 +555,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_ppc64le_cross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: linux_ppc64le_cross_target_platformlinux_hdda00e04
+          - CONFIG: linux_ppc64le_TARGETpowerpc64le-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib__h37a7a9cc
+            CONFIG_SHORT: linux_ppc64le_TARGETpowerpc64le-conda-li_h37a7a9cc
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -568,8 +568,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_ppc64le_cross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver14gcc_version14.4.0
-            CONFIG_SHORT: linux_ppc64le_cross_target_platformlinux_h5a13e842
+          - CONFIG: linux_ppc64le_TARGETpowerpc64le-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib__h74cc7687
+            CONFIG_SHORT: linux_ppc64le_TARGETpowerpc64le-conda-li_h74cc7687
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -581,8 +581,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_ppc64le_cross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: linux_ppc64le_cross_target_platformlinux_ha537b5da
+          - CONFIG: linux_ppc64le_TARGETpowerpc64le-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib__hb92b2e7e
+            CONFIG_SHORT: linux_ppc64le_TARGETpowerpc64le-conda-li_hb92b2e7e
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -594,8 +594,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_ppc64le_cross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: linux_ppc64le_cross_target_platformlinux_h2660ca9b
+          - CONFIG: linux_ppc64le_TARGETriscv64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_vers_h8194c1ae
+            CONFIG_SHORT: linux_ppc64le_TARGETriscv64-conda-linux-_h8194c1ae
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -607,8 +607,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_ppc64le_cross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_version2.39gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: linux_ppc64le_cross_target_platformlinux_h8bc87d1e
+          - CONFIG: linux_ppc64le_TARGETriscv64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_vers_hfec18f9e
+            CONFIG_SHORT: linux_ppc64le_TARGETriscv64-conda-linux-_hfec18f9e
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -620,8 +620,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_ppc64le_cross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_version2.39gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: linux_ppc64le_cross_target_platformlinux_h5cfb6b09
+          - CONFIG: linux_ppc64le_TARGETx86_64-apple-darwin13.4.0cross_target_cxx_stdliblibcxxcross_target_platformosx-64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_h2d1b30a2
+            CONFIG_SHORT: linux_ppc64le_TARGETx86_64-apple-darwin1_h2d1b30a2
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -633,8 +633,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_ppc64le_cross_target_platformosx-64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: linux_ppc64le_cross_target_platformosx-6_haefbc64c
+          - CONFIG: linux_ppc64le_TARGETx86_64-apple-darwin13.4.0cross_target_cxx_stdliblibcxxcross_target_platformosx-64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_h41060350
+            CONFIG_SHORT: linux_ppc64le_TARGETx86_64-apple-darwin1_h41060350
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -646,8 +646,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_ppc64le_cross_target_platformosx-64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: linux_ppc64le_cross_target_platformosx-6_h1528d2a3
+          - CONFIG: linux_ppc64le_TARGETx86_64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.1_hce1d324f
+            CONFIG_SHORT: linux_ppc64le_TARGETx86_64-conda-linux-g_hce1d324f
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -659,8 +659,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_ppc64le_cross_target_platformosx-arm64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: linux_ppc64le_cross_target_platformosx-a_h2739c1fe
+          - CONFIG: linux_ppc64le_TARGETx86_64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.1_hd8e5236a
+            CONFIG_SHORT: linux_ppc64le_TARGETx86_64-conda-linux-g_hd8e5236a
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -672,8 +672,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_ppc64le_cross_target_platformosx-arm64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: linux_ppc64le_cross_target_platformosx-a_h666910b2
+          - CONFIG: linux_ppc64le_TARGETx86_64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.1_hdc1cae46
+            CONFIG_SHORT: linux_ppc64le_TARGETx86_64-conda-linux-g_hdc1cae46
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -685,8 +685,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_ppc64le_cross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj_ver14gcc_version14.4.0
-            CONFIG_SHORT: linux_ppc64le_cross_target_platformwin-6_h6a485520
+          - CONFIG: linux_ppc64le_TARGETx86_64-w64-mingw32cross_target_cxx_stdliblibstdcxxcross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12g_h14476580
+            CONFIG_SHORT: linux_ppc64le_TARGETx86_64-w64-mingw32cr_h14476580
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -698,8 +698,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_ppc64le_cross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: linux_ppc64le_cross_target_platformwin-6_h577a183a
+          - CONFIG: linux_ppc64le_TARGETx86_64-w64-mingw32cross_target_cxx_stdliblibstdcxxcross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12g_h18021337
+            CONFIG_SHORT: linux_ppc64le_TARGETx86_64-w64-mingw32cr_h18021337
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -711,8 +711,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_ppc64le_cross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: linux_ppc64le_cross_target_platformwin-6_h541887c0
+          - CONFIG: linux_ppc64le_TARGETx86_64-w64-mingw32cross_target_cxx_stdliblibstdcxxcross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12g_h697d8aac
+            CONFIG_SHORT: linux_ppc64le_TARGETx86_64-w64-mingw32cr_h697d8aac
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -724,8 +724,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_riscv64_cross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: linux_riscv64_cross_target_platformlinux_h0c5a9dc3
+          - CONFIG: linux_riscv64_TARGETaarch64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_vers_h1f11e3ff
+            CONFIG_SHORT: linux_riscv64_TARGETaarch64-conda-linux-_h1f11e3ff
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -737,8 +737,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_riscv64_cross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: linux_riscv64_cross_target_platformlinux_h14496549
+          - CONFIG: linux_riscv64_TARGETaarch64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_vers_h93324322
+            CONFIG_SHORT: linux_riscv64_TARGETaarch64-conda-linux-_h93324322
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -750,8 +750,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_riscv64_cross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: linux_riscv64_cross_target_platformlinux_h1325edf7
+          - CONFIG: linux_riscv64_TARGETpowerpc64le-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib__h21dedc38
+            CONFIG_SHORT: linux_riscv64_TARGETpowerpc64le-conda-li_h21dedc38
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -763,8 +763,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_riscv64_cross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: linux_riscv64_cross_target_platformlinux_hcee4a7dd
+          - CONFIG: linux_riscv64_TARGETpowerpc64le-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib__hfecf86fa
+            CONFIG_SHORT: linux_riscv64_TARGETpowerpc64le-conda-li_hfecf86fa
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -776,8 +776,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_riscv64_cross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: linux_riscv64_cross_target_platformlinux_h447484ac
+          - CONFIG: linux_riscv64_TARGETriscv64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_vers_h2929b743
+            CONFIG_SHORT: linux_riscv64_TARGETriscv64-conda-linux-_h2929b743
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -789,8 +789,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_riscv64_cross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: linux_riscv64_cross_target_platformlinux_hd6b6da67
+          - CONFIG: linux_riscv64_TARGETriscv64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_vers_h76c9bd10
+            CONFIG_SHORT: linux_riscv64_TARGETriscv64-conda-linux-_h76c9bd10
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -802,8 +802,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_riscv64_cross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_version2.39gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: linux_riscv64_cross_target_platformlinux_hfc866909
+          - CONFIG: linux_riscv64_TARGETx86_64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.1_h4d2a5231
+            CONFIG_SHORT: linux_riscv64_TARGETx86_64-conda-linux-g_h4d2a5231
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -815,8 +815,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_riscv64_cross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_version2.39gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: linux_riscv64_cross_target_platformlinux_h97765ff9
+          - CONFIG: linux_riscv64_TARGETx86_64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.1_h52cea346
+            CONFIG_SHORT: linux_riscv64_TARGETx86_64-conda-linux-g_h52cea346
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -828,8 +828,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_riscv64_cross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: linux_riscv64_cross_target_platformwin-6_h50a151a3
+          - CONFIG: linux_riscv64_TARGETx86_64-w64-mingw32cross_target_cxx_stdliblibstdcxxcross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12g_h28ea8176
+            CONFIG_SHORT: linux_riscv64_TARGETx86_64-w64-mingw32cr_h28ea8176
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -841,8 +841,8 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_riscv64_cross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: linux_riscv64_cross_target_platformwin-6_hb1fe18f2
+          - CONFIG: linux_riscv64_TARGETx86_64-w64-mingw32cross_target_cxx_stdliblibstdcxxcross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12g_hc1a8077e
+            CONFIG_SHORT: linux_riscv64_TARGETx86_64-w64-mingw32cr_hc1a8077e
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
@@ -854,45 +854,213 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: win_64_cross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj_ver14gcc_version14.4.0
-            CONFIG_SHORT: win_64_cross_target_platformwin-64cross__h307022f1
+          - CONFIG: osx_arm64_TARGETaarch64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2_h5b0f32fb
+            CONFIG_SHORT: osx_arm64_TARGETaarch64-conda-linux-gnuc_h5b0f32fb
+            STORE_BUILD_ARTIFACTS: True
+            UPLOAD_PACKAGES: True
+            build_workspace_dir: /opt/conda-bld
+            docker_run_args: 
+            free_disk_space: skip
+            os: macos
+            pagefile_size: 0
+            resize_partitions: False
+            runs_on: ['macos-15']
+            tools_install_dir: ~/miniforge3
+          - CONFIG: osx_arm64_TARGETaarch64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2_hde73d791
+            CONFIG_SHORT: osx_arm64_TARGETaarch64-conda-linux-gnuc_hde73d791
+            STORE_BUILD_ARTIFACTS: True
+            UPLOAD_PACKAGES: True
+            build_workspace_dir: /opt/conda-bld
+            docker_run_args: 
+            free_disk_space: skip
+            os: macos
+            pagefile_size: 0
+            resize_partitions: False
+            runs_on: ['macos-15']
+            tools_install_dir: ~/miniforge3
+          - CONFIG: osx_arm64_TARGETarm64-apple-darwin20.0.0cross_target_cxx_stdliblibcxxcross_target_platformosx-arm64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_v_h0dc8de03
+            CONFIG_SHORT: osx_arm64_TARGETarm64-apple-darwin20.0.0_h0dc8de03
+            STORE_BUILD_ARTIFACTS: True
+            UPLOAD_PACKAGES: True
+            build_workspace_dir: /opt/conda-bld
+            docker_run_args: 
+            free_disk_space: skip
+            os: macos
+            pagefile_size: 0
+            resize_partitions: False
+            runs_on: ['macos-15']
+            tools_install_dir: ~/miniforge3
+          - CONFIG: osx_arm64_TARGETarm64-apple-darwin20.0.0cross_target_cxx_stdliblibcxxcross_target_platformosx-arm64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_v_h3103000d
+            CONFIG_SHORT: osx_arm64_TARGETarm64-apple-darwin20.0.0_h3103000d
+            STORE_BUILD_ARTIFACTS: True
+            UPLOAD_PACKAGES: True
+            build_workspace_dir: /opt/conda-bld
+            docker_run_args: 
+            free_disk_space: skip
+            os: macos
+            pagefile_size: 0
+            resize_partitions: False
+            runs_on: ['macos-15']
+            tools_install_dir: ~/miniforge3
+          - CONFIG: osx_arm64_TARGETpowerpc64le-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_vers_hb9e4705b
+            CONFIG_SHORT: osx_arm64_TARGETpowerpc64le-conda-linux-_hb9e4705b
+            STORE_BUILD_ARTIFACTS: True
+            UPLOAD_PACKAGES: True
+            build_workspace_dir: /opt/conda-bld
+            docker_run_args: 
+            free_disk_space: skip
+            os: macos
+            pagefile_size: 0
+            resize_partitions: False
+            runs_on: ['macos-15']
+            tools_install_dir: ~/miniforge3
+          - CONFIG: osx_arm64_TARGETpowerpc64le-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_vers_hdcbb1f00
+            CONFIG_SHORT: osx_arm64_TARGETpowerpc64le-conda-linux-_hdcbb1f00
+            STORE_BUILD_ARTIFACTS: True
+            UPLOAD_PACKAGES: True
+            build_workspace_dir: /opt/conda-bld
+            docker_run_args: 
+            free_disk_space: skip
+            os: macos
+            pagefile_size: 0
+            resize_partitions: False
+            runs_on: ['macos-15']
+            tools_install_dir: ~/miniforge3
+          - CONFIG: osx_arm64_TARGETriscv64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_version2_h8fb0bfbf
+            CONFIG_SHORT: osx_arm64_TARGETriscv64-conda-linux-gnuc_h8fb0bfbf
+            STORE_BUILD_ARTIFACTS: True
+            UPLOAD_PACKAGES: True
+            build_workspace_dir: /opt/conda-bld
+            docker_run_args: 
+            free_disk_space: skip
+            os: macos
+            pagefile_size: 0
+            resize_partitions: False
+            runs_on: ['macos-15']
+            tools_install_dir: ~/miniforge3
+          - CONFIG: osx_arm64_TARGETriscv64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_version2_hf0cb010c
+            CONFIG_SHORT: osx_arm64_TARGETriscv64-conda-linux-gnuc_hf0cb010c
+            STORE_BUILD_ARTIFACTS: True
+            UPLOAD_PACKAGES: True
+            build_workspace_dir: /opt/conda-bld
+            docker_run_args: 
+            free_disk_space: skip
+            os: macos
+            pagefile_size: 0
+            resize_partitions: False
+            runs_on: ['macos-15']
+            tools_install_dir: ~/miniforge3
+          - CONFIG: osx_arm64_TARGETx86_64-apple-darwin13.4.0cross_target_cxx_stdliblibcxxcross_target_platformosx-64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver_h89785eea
+            CONFIG_SHORT: osx_arm64_TARGETx86_64-apple-darwin13.4._h89785eea
+            STORE_BUILD_ARTIFACTS: True
+            UPLOAD_PACKAGES: True
+            build_workspace_dir: /opt/conda-bld
+            docker_run_args: 
+            free_disk_space: skip
+            os: macos
+            pagefile_size: 0
+            resize_partitions: False
+            runs_on: ['macos-15']
+            tools_install_dir: ~/miniforge3
+          - CONFIG: osx_arm64_TARGETx86_64-apple-darwin13.4.0cross_target_cxx_stdliblibcxxcross_target_platformosx-64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver_hf4b8990b
+            CONFIG_SHORT: osx_arm64_TARGETx86_64-apple-darwin13.4._hf4b8990b
+            STORE_BUILD_ARTIFACTS: True
+            UPLOAD_PACKAGES: True
+            build_workspace_dir: /opt/conda-bld
+            docker_run_args: 
+            free_disk_space: skip
+            os: macos
+            pagefile_size: 0
+            resize_partitions: False
+            runs_on: ['macos-15']
+            tools_install_dir: ~/miniforge3
+          - CONFIG: osx_arm64_TARGETx86_64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_h7937c7ee
+            CONFIG_SHORT: osx_arm64_TARGETx86_64-conda-linux-gnucr_h7937c7ee
+            STORE_BUILD_ARTIFACTS: True
+            UPLOAD_PACKAGES: True
+            build_workspace_dir: /opt/conda-bld
+            docker_run_args: 
+            free_disk_space: skip
+            os: macos
+            pagefile_size: 0
+            resize_partitions: False
+            runs_on: ['macos-15']
+            tools_install_dir: ~/miniforge3
+          - CONFIG: osx_arm64_TARGETx86_64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_h8cf03069
+            CONFIG_SHORT: osx_arm64_TARGETx86_64-conda-linux-gnucr_h8cf03069
+            STORE_BUILD_ARTIFACTS: True
+            UPLOAD_PACKAGES: True
+            build_workspace_dir: /opt/conda-bld
+            docker_run_args: 
+            free_disk_space: skip
+            os: macos
+            pagefile_size: 0
+            resize_partitions: False
+            runs_on: ['macos-15']
+            tools_install_dir: ~/miniforge3
+          - CONFIG: osx_arm64_TARGETx86_64-w64-mingw32cross_target_cxx_stdliblibstdcxxcross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_m_ha09faf1d
+            CONFIG_SHORT: osx_arm64_TARGETx86_64-w64-mingw32cross__ha09faf1d
+            STORE_BUILD_ARTIFACTS: True
+            UPLOAD_PACKAGES: True
+            build_workspace_dir: /opt/conda-bld
+            docker_run_args: 
+            free_disk_space: skip
+            os: macos
+            pagefile_size: 0
+            resize_partitions: False
+            runs_on: ['macos-15']
+            tools_install_dir: ~/miniforge3
+          - CONFIG: osx_arm64_TARGETx86_64-w64-mingw32cross_target_cxx_stdliblibstdcxxcross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_m_hf3b5c94c
+            CONFIG_SHORT: osx_arm64_TARGETx86_64-w64-mingw32cross__hf3b5c94c
+            STORE_BUILD_ARTIFACTS: True
+            UPLOAD_PACKAGES: True
+            build_workspace_dir: /opt/conda-bld
+            docker_run_args: 
+            free_disk_space: skip
+            os: macos
+            pagefile_size: 0
+            resize_partitions: False
+            runs_on: ['macos-15']
+            tools_install_dir: ~/miniforge3
+          - CONFIG: win_64_TARGETx86_64-w64-mingw32cross_target_cxx_stdliblibstdcxxcross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj__h2453e0b9
+            CONFIG_SHORT: win_64_TARGETx86_64-w64-mingw32cross_tar_h2453e0b9
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
-            build_workspace_dir: C:\\bld\\
+            build_workspace_dir: build_artifacts
             docker_run_args: 
             free_disk_space: skip
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-latest']
-            tools_install_dir: C:\Miniforge
-          - CONFIG: win_64_cross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj_ver15gcc_version15.3.0
-            CONFIG_SHORT: win_64_cross_target_platformwin-64cross__h6f5af5e2
+            tools_install_dir: ~/miniforge3
+          - CONFIG: win_64_TARGETx86_64-w64-mingw32cross_target_cxx_stdliblibstdcxxcross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj__hec6a724f
+            CONFIG_SHORT: win_64_TARGETx86_64-w64-mingw32cross_tar_hec6a724f
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
-            build_workspace_dir: C:\\bld\\
+            build_workspace_dir: build_artifacts
             docker_run_args: 
             free_disk_space: skip
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-latest']
-            tools_install_dir: C:\Miniforge
-          - CONFIG: win_64_cross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj_ver16gcc_version16.2.0
-            CONFIG_SHORT: win_64_cross_target_platformwin-64cross__heb253a7f
+            tools_install_dir: ~/miniforge3
+          - CONFIG: win_64_TARGETx86_64-w64-mingw32cross_target_cxx_stdliblibstdcxxcross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj__hf5a0bced
+            CONFIG_SHORT: win_64_TARGETx86_64-w64-mingw32cross_tar_hf5a0bced
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma10
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
-            build_workspace_dir: C:\\bld\\
+            build_workspace_dir: build_artifacts
             docker_run_args: 
             free_disk_space: skip
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-latest']
-            tools_install_dir: C:\Miniforge
+            tools_install_dir: ~/miniforge3
     steps:
 
     - name: Checkout code
@@ -903,6 +1071,8 @@ jobs:
       run: |
         if [[ "$(uname -m)" == "x86_64" ]]; then
           docker run --rm --privileged multiarch/qemu-user-static:register --reset --credential yes
+        elif [[ "$(uname -m)" == "aarch64" ]]; then
+          docker run --rm --privileged --entrypoint /opt/docker/bin/register-binfmt ${{ matrix.DOCKER_IMAGE }} aarch64
         fi
 
     - name: Build on Linux
@@ -977,7 +1147,7 @@ jobs:
         set "sha=%GITHUB_SHA%"
         call ".scripts\run_win_build.bat"
       env:
-        BUILD_PLATFORM: ${{ matrix.build_platform }}
+        CF_BUILD_PLATFORM: ${{ matrix.CF_BUILD_PLATFORM }}
         CI: github_actions
         CONDA_BLD_PATH: ${{ matrix.build_workspace_dir }}
         CONFIG: ${{ matrix.CONFIG }}
@@ -1024,6 +1194,7 @@ jobs:
         CONFIG: ${{ matrix.CONFIG }}
         CONFIG_SHORT: ${{ matrix.CONFIG_SHORT }}
         JOB_STATUS: ${{ steps.determine-status.outputs.status }}
+        MINIFORGE_HOME: ${{ matrix.tools_install_dir }}
         OS: ${{ matrix.os }}
       run: |
         export ARTIFACT_STAGING_DIR="$GITHUB_WORKSPACE"
@@ -1036,8 +1207,9 @@ jobs:
         # Use different prefix for successful and failed build artifacts
         # so random failures don't prevent rebuilds from creating artifacts.
         if [ $JOB_STATUS == "failure" ]; then
-          export BLD_ARTIFACT_PREFIX="conda_artifacts"
+          export BLD_ARTIFACT_PREFIX="conda_pkgs_failed"
           export ENV_ARTIFACT_PREFIX="conda_envs"
+          export WRK_ARTIFACT_PREFIX="conda_work"
         else
           export BLD_ARTIFACT_PREFIX="conda_pkgs"
         fi
@@ -1048,20 +1220,32 @@ jobs:
         fi
 
     - name: Store conda build artifacts
-      uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
-      if: ${{ always() && steps.prepare-artifacts.outcome == 'success' }}
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+      if: ${{ always() && steps.prepare-artifacts.outcome == 'success' && steps.prepare-artifacts.outputs.BLD_ARTIFACT_PATH != '' }}
       with:
         name: ${{ steps.prepare-artifacts.outputs.BLD_ARTIFACT_NAME }}
         path: ${{ steps.prepare-artifacts.outputs.BLD_ARTIFACT_PATH }}
         retention-days: 14
+        archive: false
+      continue-on-error: true
+
+    - name: Store conda work directory artifacts
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+      if: ${{ always() && steps.prepare-artifacts.outcome == 'success' && steps.prepare-artifacts.outputs.WRK_ARTIFACT_PATH != '' }}
+      with:
+        name: ${{ steps.prepare-artifacts.outputs.WRK_ARTIFACT_NAME }}
+        path: ${{ steps.prepare-artifacts.outputs.WRK_ARTIFACT_PATH }}
+        retention-days: 14
+        archive: false
       continue-on-error: true
 
     - name: Store conda build environment artifacts
-      uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
       # only relevant if build failed, see above
-      if: ${{ always() && steps.determine-status.outputs.status == 'failure' && steps.prepare-artifacts.outcome == 'success' }}
+      if: ${{ always() && steps.prepare-artifacts.outcome == 'success' && steps.prepare-artifacts.outputs.ENV_ARTIFACT_PATH != '' }}
       with:
         name: ${{ steps.prepare-artifacts.outputs.ENV_ARTIFACT_NAME }}
         path: ${{ steps.prepare-artifacts.outputs.ENV_ARTIFACT_PATH }}
         retention-days: 14
+        archive: false
       continue-on-error: true

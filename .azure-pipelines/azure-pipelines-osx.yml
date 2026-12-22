@@ -5,322 +5,168 @@
 jobs:
 - job: osx
   pool:
-    vmImage: $(VMIMAGE)
+    vmImage: $(vm_image)
   strategy:
     matrix:
-      ? osx_64_cross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver15gcc_version15.3.0
-      : CONFIG: osx_64_cross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver15gcc_version15.3.0
+      ? osx_64_TARGETaarch64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2.17_hab491e91
+      : CONFIG: osx_64_TARGETaarch64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2.17_hab491e91
         UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15
-        build_workspace_dir: ~/miniforge3/conda-bld
+        build_workspace_dir: /opt/conda-bld
         free_disk_space: skip
         pagefile_size: 0
         resize_partitions: false
         store_build_artifacts: true
         tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_64_cross_target_platformlinux-64cros_h13ee771d
-      ? osx_64_cross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver16gcc_version16.2.0
-      : CONFIG: osx_64_cross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver16gcc_version16.2.0
+        vm_image: macOS-15
+        CONFIG_SHORT: osx_64_TARGETaarch64-conda-linux-gnucros_hab491e91
+      ? osx_64_TARGETaarch64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2.17_hca88c718
+      : CONFIG: osx_64_TARGETaarch64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2.17_hca88c718
         UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15
-        build_workspace_dir: ~/miniforge3/conda-bld
+        build_workspace_dir: /opt/conda-bld
         free_disk_space: skip
         pagefile_size: 0
         resize_partitions: false
         store_build_artifacts: true
         tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_64_cross_target_platformlinux-64cros_h27ad4af5
-      ? osx_64_cross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver15gcc_version15.3.0
-      : CONFIG: osx_64_cross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver15gcc_version15.3.0
+        vm_image: macOS-15
+        CONFIG_SHORT: osx_64_TARGETaarch64-conda-linux-gnucros_hca88c718
+      ? osx_64_TARGETarm64-apple-darwin20.0.0cross_target_cxx_stdliblibcxxcross_target_platformosx-arm64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver1_h2798f1b0
+      : CONFIG: osx_64_TARGETarm64-apple-darwin20.0.0cross_target_cxx_stdliblibcxxcross_target_platformosx-arm64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver1_h2798f1b0
         UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15
-        build_workspace_dir: ~/miniforge3/conda-bld
+        build_workspace_dir: /opt/conda-bld
         free_disk_space: skip
         pagefile_size: 0
         resize_partitions: false
         store_build_artifacts: true
         tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_64_cross_target_platformlinux-aarch6_h02aef25a
-      ? osx_64_cross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver16gcc_version16.2.0
-      : CONFIG: osx_64_cross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver16gcc_version16.2.0
+        vm_image: macOS-15
+        CONFIG_SHORT: osx_64_TARGETarm64-apple-darwin20.0.0cro_h2798f1b0
+      ? osx_64_TARGETarm64-apple-darwin20.0.0cross_target_cxx_stdliblibcxxcross_target_platformosx-arm64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver1_h9122d473
+      : CONFIG: osx_64_TARGETarm64-apple-darwin20.0.0cross_target_cxx_stdliblibcxxcross_target_platformosx-arm64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver1_h9122d473
         UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15
-        build_workspace_dir: ~/miniforge3/conda-bld
+        build_workspace_dir: /opt/conda-bld
         free_disk_space: skip
         pagefile_size: 0
         resize_partitions: false
         store_build_artifacts: true
         tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_64_cross_target_platformlinux-aarch6_h8b562f22
-      ? osx_64_cross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver15gcc_version15.3.0
-      : CONFIG: osx_64_cross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver15gcc_version15.3.0
+        vm_image: macOS-15
+        CONFIG_SHORT: osx_64_TARGETarm64-apple-darwin20.0.0cro_h9122d473
+      ? osx_64_TARGETpowerpc64le-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_version_h0b52ab70
+      : CONFIG: osx_64_TARGETpowerpc64le-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_version_h0b52ab70
         UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15
-        build_workspace_dir: ~/miniforge3/conda-bld
+        build_workspace_dir: /opt/conda-bld
         free_disk_space: skip
         pagefile_size: 0
         resize_partitions: false
         store_build_artifacts: true
         tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_64_cross_target_platformlinux-ppc64l_h32160150
-      ? osx_64_cross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver16gcc_version16.2.0
-      : CONFIG: osx_64_cross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver16gcc_version16.2.0
+        vm_image: macOS-15
+        CONFIG_SHORT: osx_64_TARGETpowerpc64le-conda-linux-gnu_h0b52ab70
+      ? osx_64_TARGETpowerpc64le-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_version_h6454e0a5
+      : CONFIG: osx_64_TARGETpowerpc64le-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_version_h6454e0a5
         UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15
-        build_workspace_dir: ~/miniforge3/conda-bld
+        build_workspace_dir: /opt/conda-bld
         free_disk_space: skip
         pagefile_size: 0
         resize_partitions: false
         store_build_artifacts: true
         tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_64_cross_target_platformlinux-ppc64l_he71f2d3a
-      ? osx_64_cross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_version2.39gcc_maj_ver15gcc_version15.3.0
-      : CONFIG: osx_64_cross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_version2.39gcc_maj_ver15gcc_version15.3.0
+        vm_image: macOS-15
+        CONFIG_SHORT: osx_64_TARGETpowerpc64le-conda-linux-gnu_h6454e0a5
+      ? osx_64_TARGETriscv64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_version2.39_h4dec2efa
+      : CONFIG: osx_64_TARGETriscv64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_version2.39_h4dec2efa
         UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15
-        build_workspace_dir: ~/miniforge3/conda-bld
+        build_workspace_dir: /opt/conda-bld
         free_disk_space: skip
         pagefile_size: 0
         resize_partitions: false
         store_build_artifacts: true
         tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_64_cross_target_platformlinux-riscv6_h179b7765
-      ? osx_64_cross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_version2.39gcc_maj_ver16gcc_version16.2.0
-      : CONFIG: osx_64_cross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_version2.39gcc_maj_ver16gcc_version16.2.0
+        vm_image: macOS-15
+        CONFIG_SHORT: osx_64_TARGETriscv64-conda-linux-gnucros_h4dec2efa
+      ? osx_64_TARGETriscv64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_version2.39_h87bcb474
+      : CONFIG: osx_64_TARGETriscv64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_version2.39_h87bcb474
         UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15
-        build_workspace_dir: ~/miniforge3/conda-bld
+        build_workspace_dir: /opt/conda-bld
         free_disk_space: skip
         pagefile_size: 0
         resize_partitions: false
         store_build_artifacts: true
         tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_64_cross_target_platformlinux-riscv6_hbb6792f5
-      osx_64_cross_target_platformosx-64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver15gcc_version15.3.0:
-        CONFIG: osx_64_cross_target_platformosx-64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver15gcc_version15.3.0
+        vm_image: macOS-15
+        CONFIG_SHORT: osx_64_TARGETriscv64-conda-linux-gnucros_h87bcb474
+      ? osx_64_TARGETx86_64-apple-darwin13.4.0cross_target_cxx_stdliblibcxxcross_target_platformosx-64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver15g_h176b8bd0
+      : CONFIG: osx_64_TARGETx86_64-apple-darwin13.4.0cross_target_cxx_stdliblibcxxcross_target_platformosx-64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver15g_h176b8bd0
         UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15
-        build_workspace_dir: ~/miniforge3/conda-bld
+        build_workspace_dir: /opt/conda-bld
         free_disk_space: skip
         pagefile_size: 0
         resize_partitions: false
         store_build_artifacts: true
         tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_64_cross_target_platformosx-64cross__hac5de08b
-      osx_64_cross_target_platformosx-64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver16gcc_version16.2.0:
-        CONFIG: osx_64_cross_target_platformosx-64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver16gcc_version16.2.0
+        vm_image: macOS-15
+        CONFIG_SHORT: osx_64_TARGETx86_64-apple-darwin13.4.0cr_h176b8bd0
+      ? osx_64_TARGETx86_64-apple-darwin13.4.0cross_target_cxx_stdliblibcxxcross_target_platformosx-64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver16g_hc01c74d7
+      : CONFIG: osx_64_TARGETx86_64-apple-darwin13.4.0cross_target_cxx_stdliblibcxxcross_target_platformosx-64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver16g_hc01c74d7
         UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15
-        build_workspace_dir: ~/miniforge3/conda-bld
+        build_workspace_dir: /opt/conda-bld
         free_disk_space: skip
         pagefile_size: 0
         resize_partitions: false
         store_build_artifacts: true
         tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_64_cross_target_platformosx-64cross__h0f0b6e79
-      osx_64_cross_target_platformosx-arm64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver15gcc_version15.3.0:
-        CONFIG: osx_64_cross_target_platformosx-arm64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver15gcc_version15.3.0
+        vm_image: macOS-15
+        CONFIG_SHORT: osx_64_TARGETx86_64-apple-darwin13.4.0cr_hc01c74d7
+      ? osx_64_TARGETx86_64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_ma_h98bab8b2
+      : CONFIG: osx_64_TARGETx86_64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_ma_h98bab8b2
         UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15
-        build_workspace_dir: ~/miniforge3/conda-bld
+        build_workspace_dir: /opt/conda-bld
         free_disk_space: skip
         pagefile_size: 0
         resize_partitions: false
         store_build_artifacts: true
         tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_64_cross_target_platformosx-arm64cro_h6d93832c
-      osx_64_cross_target_platformosx-arm64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver16gcc_version16.2.0:
-        CONFIG: osx_64_cross_target_platformosx-arm64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver16gcc_version16.2.0
+        vm_image: macOS-15
+        CONFIG_SHORT: osx_64_TARGETx86_64-conda-linux-gnucross_h98bab8b2
+      ? osx_64_TARGETx86_64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_ma_hdd256592
+      : CONFIG: osx_64_TARGETx86_64-conda-linux-gnucross_target_cxx_stdliblibstdcxxcross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_ma_hdd256592
         UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15
-        build_workspace_dir: ~/miniforge3/conda-bld
+        build_workspace_dir: /opt/conda-bld
         free_disk_space: skip
         pagefile_size: 0
         resize_partitions: false
         store_build_artifacts: true
         tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_64_cross_target_platformosx-arm64cro_h44fa5421
-      ? osx_64_cross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj_ver15gcc_version15.3.0
-      : CONFIG: osx_64_cross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj_ver15gcc_version15.3.0
+        vm_image: macOS-15
+        CONFIG_SHORT: osx_64_TARGETx86_64-conda-linux-gnucross_hdd256592
+      ? osx_64_TARGETx86_64-w64-mingw32cross_target_cxx_stdliblibstdcxxcross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj__h03bf2d82
+      : CONFIG: osx_64_TARGETx86_64-w64-mingw32cross_target_cxx_stdliblibstdcxxcross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj__h03bf2d82
         UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15
-        build_workspace_dir: ~/miniforge3/conda-bld
+        build_workspace_dir: /opt/conda-bld
         free_disk_space: skip
         pagefile_size: 0
         resize_partitions: false
         store_build_artifacts: true
         tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_64_cross_target_platformwin-64cross__hef6effd5
-      ? osx_64_cross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj_ver16gcc_version16.2.0
-      : CONFIG: osx_64_cross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj_ver16gcc_version16.2.0
+        vm_image: macOS-15
+        CONFIG_SHORT: osx_64_TARGETx86_64-w64-mingw32cross_tar_h03bf2d82
+      ? osx_64_TARGETx86_64-w64-mingw32cross_target_cxx_stdliblibstdcxxcross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj__h644e9f3e
+      : CONFIG: osx_64_TARGETx86_64-w64-mingw32cross_target_cxx_stdliblibstdcxxcross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj__h644e9f3e
         UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15
-        build_workspace_dir: ~/miniforge3/conda-bld
+        build_workspace_dir: /opt/conda-bld
         free_disk_space: skip
         pagefile_size: 0
         resize_partitions: false
         store_build_artifacts: true
         tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_64_cross_target_platformwin-64cross__h084fd508
-      ? osx_arm64_cross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver15gcc_version15.3.0
-      : CONFIG: osx_arm64_cross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver15gcc_version15.3.0
-        UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15-arm64
-        build_workspace_dir: ~/miniforge3/conda-bld
-        free_disk_space: skip
-        pagefile_size: 0
-        resize_partitions: false
-        store_build_artifacts: true
-        tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_arm64_cross_target_platformlinux-64c_h38a7878f
-      ? osx_arm64_cross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver16gcc_version16.2.0
-      : CONFIG: osx_arm64_cross_target_platformlinux-64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver16gcc_version16.2.0
-        UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15-arm64
-        build_workspace_dir: ~/miniforge3/conda-bld
-        free_disk_space: skip
-        pagefile_size: 0
-        resize_partitions: false
-        store_build_artifacts: true
-        tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_arm64_cross_target_platformlinux-64c_hdbfc0d24
-      ? osx_arm64_cross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver15gcc_version15.3.0
-      : CONFIG: osx_arm64_cross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver15gcc_version15.3.0
-        UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15-arm64
-        build_workspace_dir: ~/miniforge3/conda-bld
-        free_disk_space: skip
-        pagefile_size: 0
-        resize_partitions: false
-        store_build_artifacts: true
-        tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_arm64_cross_target_platformlinux-aar_hc8af8943
-      ? osx_arm64_cross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver16gcc_version16.2.0
-      : CONFIG: osx_arm64_cross_target_platformlinux-aarch64cross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver16gcc_version16.2.0
-        UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15-arm64
-        build_workspace_dir: ~/miniforge3/conda-bld
-        free_disk_space: skip
-        pagefile_size: 0
-        resize_partitions: false
-        store_build_artifacts: true
-        tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_arm64_cross_target_platformlinux-aar_h68a1e79e
-      ? osx_arm64_cross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver15gcc_version15.3.0
-      : CONFIG: osx_arm64_cross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver15gcc_version15.3.0
-        UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15-arm64
-        build_workspace_dir: ~/miniforge3/conda-bld
-        free_disk_space: skip
-        pagefile_size: 0
-        resize_partitions: false
-        store_build_artifacts: true
-        tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_arm64_cross_target_platformlinux-ppc_h961bf960
-      ? osx_arm64_cross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver16gcc_version16.2.0
-      : CONFIG: osx_arm64_cross_target_platformlinux-ppc64lecross_target_stdlibsysrootcross_target_stdlib_version2.17gcc_maj_ver16gcc_version16.2.0
-        UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15-arm64
-        build_workspace_dir: ~/miniforge3/conda-bld
-        free_disk_space: skip
-        pagefile_size: 0
-        resize_partitions: false
-        store_build_artifacts: true
-        tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_arm64_cross_target_platformlinux-ppc_h174975e8
-      ? osx_arm64_cross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_version2.39gcc_maj_ver15gcc_version15.3.0
-      : CONFIG: osx_arm64_cross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_version2.39gcc_maj_ver15gcc_version15.3.0
-        UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15-arm64
-        build_workspace_dir: ~/miniforge3/conda-bld
-        free_disk_space: skip
-        pagefile_size: 0
-        resize_partitions: false
-        store_build_artifacts: true
-        tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_arm64_cross_target_platformlinux-ris_hc4dcf1a7
-      ? osx_arm64_cross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_version2.39gcc_maj_ver16gcc_version16.2.0
-      : CONFIG: osx_arm64_cross_target_platformlinux-riscv64cross_target_stdlibsysrootcross_target_stdlib_version2.39gcc_maj_ver16gcc_version16.2.0
-        UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15-arm64
-        build_workspace_dir: ~/miniforge3/conda-bld
-        free_disk_space: skip
-        pagefile_size: 0
-        resize_partitions: false
-        store_build_artifacts: true
-        tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_arm64_cross_target_platformlinux-ris_hd916f097
-      osx_arm64_cross_target_platformosx-64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver15gcc_version15.3.0:
-        CONFIG: osx_arm64_cross_target_platformosx-64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver15gcc_version15.3.0
-        UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15-arm64
-        build_workspace_dir: ~/miniforge3/conda-bld
-        free_disk_space: skip
-        pagefile_size: 0
-        resize_partitions: false
-        store_build_artifacts: true
-        tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_arm64_cross_target_platformosx-64cro_h69d97464
-      osx_arm64_cross_target_platformosx-64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver16gcc_version16.2.0:
-        CONFIG: osx_arm64_cross_target_platformosx-64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver16gcc_version16.2.0
-        UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15-arm64
-        build_workspace_dir: ~/miniforge3/conda-bld
-        free_disk_space: skip
-        pagefile_size: 0
-        resize_partitions: false
-        store_build_artifacts: true
-        tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_arm64_cross_target_platformosx-64cro_hfc8228bb
-      osx_arm64_cross_target_platformosx-arm64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver15gcc_version15.3.0:
-        CONFIG: osx_arm64_cross_target_platformosx-arm64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver15gcc_version15.3.0
-        UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15-arm64
-        build_workspace_dir: ~/miniforge3/conda-bld
-        free_disk_space: skip
-        pagefile_size: 0
-        resize_partitions: false
-        store_build_artifacts: true
-        tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_arm64_cross_target_platformosx-arm64_h68046695
-      osx_arm64_cross_target_platformosx-arm64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver16gcc_version16.2.0:
-        CONFIG: osx_arm64_cross_target_platformosx-arm64cross_target_stdlibNonecross_target_stdlib_version0gcc_maj_ver16gcc_version16.2.0
-        UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15-arm64
-        build_workspace_dir: ~/miniforge3/conda-bld
-        free_disk_space: skip
-        pagefile_size: 0
-        resize_partitions: false
-        store_build_artifacts: true
-        tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_arm64_cross_target_platformosx-arm64_hc31e1a8e
-      ? osx_arm64_cross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj_ver15gcc_version15.3.0
-      : CONFIG: osx_arm64_cross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj_ver15gcc_version15.3.0
-        UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15-arm64
-        build_workspace_dir: ~/miniforge3/conda-bld
-        free_disk_space: skip
-        pagefile_size: 0
-        resize_partitions: false
-        store_build_artifacts: true
-        tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_arm64_cross_target_platformwin-64cro_hf90a4d65
-      ? osx_arm64_cross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj_ver16gcc_version16.2.0
-      : CONFIG: osx_arm64_cross_target_platformwin-64cross_target_stdlibm2w64-sysrootcross_target_stdlib_version12gcc_maj_ver16gcc_version16.2.0
-        UPLOAD_PACKAGES: 'True'
-        VMIMAGE: macOS-15-arm64
-        build_workspace_dir: ~/miniforge3/conda-bld
-        free_disk_space: skip
-        pagefile_size: 0
-        resize_partitions: false
-        store_build_artifacts: true
-        tools_install_dir: ~/miniforge3
-        CONFIG_SHORT: osx_arm64_cross_target_platformwin-64cro_h4b72a8a8
+        vm_image: macOS-15
+        CONFIG_SHORT: osx_64_TARGETx86_64-w64-mingw32cross_tar_h644e9f3e
   timeoutInMinutes: 360
-  variables: {}
+  variables:
+  - group: anaconda-org
 
   steps:
-  # TODO: Fast finish on azure pipelines?
   - script: |
       export CI=azure
       export CONDA_BLD_PATH=$(build_workspace_dir)
@@ -346,15 +192,18 @@ jobs:
   - script: |
       export ARTIFACT_STAGING_DIR="$(Build.ArtifactStagingDirectory)"
       # Archive everything in CONDA_BLD_PATH except environments
-      export BLD_ARTIFACT_PREFIX=conda_artifacts
+      export BLD_ARTIFACT_PREFIX=conda_pkgs
       export CI=azure
       export CI_RUN_ID=$(build.BuildNumber).$(system.JobAttempt)
       export CONDA_BLD_PATH=$(build_workspace_dir)
       export FEEDSTOCK_NAME=$(basename ${BUILD_REPOSITORY_NAME})
       export MINIFORGE_HOME=$(tools_install_dir)
       if [[ "$AGENT_JOBSTATUS" == "Failed" ]]; then
+        # Use a distinct prefix on failure (to match GHA).
+        export BLD_ARTIFACT_PREFIX=conda_pkgs_failed
         # Archive the CONDA_BLD_PATH environments only when the job fails
         export ENV_ARTIFACT_PREFIX=conda_envs
+        export WRK_ARTIFACT_PREFIX=conda_work
       fi
       ./.scripts/create_conda_build_artifacts.sh
     displayName: Prepare conda build artifacts
@@ -366,6 +215,13 @@ jobs:
     inputs:
       targetPath: $(BLD_ARTIFACT_PATH)
       artifactName: $(BLD_ARTIFACT_NAME)
+
+  - task: PublishPipelineArtifact@1
+    displayName: Store conda work directoryartifacts
+    condition: not(eq(variables.WRK_ARTIFACT_PATH, ''))
+    inputs:
+      targetPath: $(WRK_ARTIFACT_PATH)
+      artifactName: $(WRK_ARTIFACT_NAME)
 
   - task: PublishPipelineArtifact@1
     displayName: Store conda build environment artifacts
