@@ -615,6 +615,8 @@ outputs:
             then: libcxx
       ignore_run_exports:
         from_package:
+          # target libraries; for the native compiler they are dependencies already
+          - gcc_impl_${{ cross_target_platform }}
           - ${{ cross_target_stdlib }}_${{ cross_target_platform }}
     tests:
       - package_contents:
@@ -736,6 +738,8 @@ outputs:
           - libgcc >=${{ gcc_version }}
       ignore_run_exports:
         from_package:
+          # target libraries; for the native compiler they are dependencies already
+          - gcc_impl_${{ cross_target_platform }}
           - ${{ cross_target_stdlib }}_${{ cross_target_platform }}
     tests:
       - package_contents:
