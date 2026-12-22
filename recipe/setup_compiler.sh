@@ -206,7 +206,7 @@ else
 fi
 
 # rattler-build exports SHLIB_EXT=.not_implemented for staging builds;
-# derive it from target_platform like conda-build did (install-gcc.sh uses
+# derive it from target_platform like conda-build did (build.sh uses
 # it for the shared-library symlinks in lib/gcc/$TARGET/$gcc_version)
 if [[ "$target_platform" == osx-* ]]; then
   export SHLIB_EXT=".dylib"
