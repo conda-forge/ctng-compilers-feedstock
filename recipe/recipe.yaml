@@ -285,7 +285,8 @@ outputs:
           - "${{ path_prefix }}libexec/gcc/${{ TARGET }}/${{ gcc_version }}/**"
           - "${{ path_prefix }}share/info/*.info"
           - "${{ path_prefix }}share/licenses/gcc/**"
-          - "${{ path_prefix }}share/man/**"
+          - "${{ path_prefix }}share/man/man1/${{ TARGET }}-*"
+          - "${{ path_prefix }}share/man/man7/**"
         exclude:
           - "${{ path_prefix }}lib/gcc/${{ TARGET }}/${{ gcc_version }}/conda.specs"
           - "${{ path_prefix }}lib/gcc/${{ TARGET }}/${{ gcc_version }}/crt*.o"
@@ -303,8 +304,8 @@ outputs:
           - "${{ path_prefix }}lib/gcc/${{ TARGET }}/${{ gcc_version }}/libsupc++*"
           - "${{ path_prefix }}libexec/gcc/${{ TARGET }}/${{ gcc_version }}/cc1plus*"
           - "${{ path_prefix }}libexec/gcc/${{ TARGET }}/${{ gcc_version }}/f951*"
-          # in gfortran_impl (the gfortran man page, in contrast, stays in
-          # share/man/** above: gcc's install-man installs the man pages of
+          # in gfortran_impl (the prefixed gfortran man page, in contrast,
+          # stays in share/man/man1 above: gcc's install-man installs the man pages of
           # all enabled languages)
           - "${{ path_prefix }}share/info/gfortran.info"
           # in libgcc
@@ -464,6 +465,9 @@ outputs:
         - "${{ path_prefix }}bin/gcov*"
         - "${{ path_prefix }}bin/cc*"
         - "${{ path_prefix }}bin/cpp*"
+        - "${{ path_prefix }}share/man/man1/gcc*"
+        - "${{ path_prefix }}share/man/man1/gcov*"
+        - "${{ path_prefix }}share/man/man1/cpp*"
     requirements:
       host:
         - ${{ pin_subpackage("gcc_impl_" ~ cross_target_platform, exact=True) }}
@@ -674,6 +678,7 @@ outputs:
       files:
         - "${{ path_prefix }}bin/g++*"
         - "${{ path_prefix }}bin/c++*"
+        - "${{ path_prefix }}share/man/man1/g++*"
     requirements:
       host:
         - ${{ pin_subpackage("gxx_impl_" ~ cross_target_platform, exact=True) }}
@@ -786,6 +791,7 @@ outputs:
         down_prioritize_variant: ${{ 1 if not with_conda_specs else 0 }}
       files:
         - "${{ path_prefix }}bin/gfortran*"
+        - "${{ path_prefix }}share/man/man1/gfortran*"
     requirements:
       host:
         - ${{ pin_subpackage("gfortran_impl_" ~ cross_target_platform, exact=True) }}

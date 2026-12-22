@@ -168,6 +168,7 @@ fi
   --build=$BUILD \
   --host=$HOST \
   --target=$TARGET \
+  --program-prefix="${TARGET}-" \
   --enable-languages=c,c++,fortran,objc,obj-c++ \
   --enable-libgomp \
   --disable-libssp \
@@ -196,6 +197,12 @@ make -j${CPU_COUNT} || (cat ${TARGET}/libgomp/config.log; false)
 set -o pipefail
 
 make install
+
+if [[ "${HOST}" == "${TARGET}" ]]; then
+  # native compilers are installed as ${TARGET}-<name> as well, which becomes
+  # ${TARGET}-${TARGET}-<name> with --program-prefix
+  rm -f ${PREFIX}/bin/${TARGET}-${TARGET}-*
+fi
 
 # not packaged
 rm -rf ${PREFIX}/lib/gcc/${TARGET}/${gcc_version}/include/objc
@@ -469,7 +476,7 @@ else
 fi
 cp -f -P ${SRC_DIR}/build/${TARGET}/libgfortran/.libs/libgfortran.*a ${PREFIX}/lib/gcc/${TARGET}/${gcc_version}/
 
-# --- strip and un-prefixed tools ---
+# --- strip ---
 
 set +x
 # Strip executables, we may want to install to a different prefix
@@ -490,18 +497,6 @@ pushd ${PREFIX}
 popd
 
 set -x
-
-# When host=target, gcc installs un-prefixed tools together with prefixed-tools
-# In the case of cpp, only un-prefixed cpp. Let's copy the un-prefixed tool
-# to prefix-tool and delete the un-prefixed one to get back ct-ng behaviour
-for tool in gcc g++ gfortran cpp gcc-ar gcc-nm gcc-ranlib c++ gcov gcov-dump gcov-tool; do
-  if [ -f ${PREFIX}/bin/${tool}${EXEEXT} ]; then
-    if [ ! -f ${PREFIX}/bin/${TARGET}-${tool}${EXEEXT} ]; then
-      cp ${PREFIX}/bin/${tool}${EXEEXT} ${PREFIX}/bin/${TARGET}-${tool}${EXEEXT}
-    fi
-    rm ${PREFIX}/bin/${tool}${EXEEXT}
-  fi
-done
 
 # --- _openmp_mutex, conda-gcc-specs, gcc, gxx and gfortran, native only ---
 
@@ -564,6 +559,10 @@ if [[ "${HOST}" == "${TARGET}" ]]; then
   fi
   for tool in ${TOOLS}; do
     $symlink_or_copy ${PREFIX}/bin/${TARGET}-${tool}${EXEEXT} ${PREFIX}/bin/${tool}${EXEEXT}
+    # `man gcc` etc. belong to the packages with the un-prefixed tools
+    if [[ -f ${PREFIX}/share/man/man1/${TARGET}-${tool}.1 ]]; then
+      $symlink_or_copy ${PREFIX}/share/man/man1/${TARGET}-${tool}.1 ${PREFIX}/share/man/man1/${tool}.1
+    fi
   done
 fi
 
