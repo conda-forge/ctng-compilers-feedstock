@@ -51,6 +51,12 @@ unset CONDA_BUILD_SYSROOT
 # $PYTHON is set but cannot be executed. conda-build never set it here.
 unset PYTHON
 
+# rattler-build defaults to 10.9 on osx-64 unless the variant config sets this;
+# use conda-forge's deployment target like conda-build did
+if [[ "$target_platform" == osx-* ]]; then
+  export MACOSX_DEPLOYMENT_TARGET=${c_stdlib_version}
+fi
+
 extra_pkgs=()
 
 # package downloads from conda.anaconda.org time out intermittently on the
